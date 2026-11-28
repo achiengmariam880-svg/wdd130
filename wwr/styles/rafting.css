@@ -6,6 +6,11 @@
   display: block;
 }
 
+.social-media img {
+  width: 32px;
+  height: auto;
+}
+
 address {
   font-style: normal;
   line-height: 1.6;
