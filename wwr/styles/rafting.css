@@ -1,6 +1,8 @@
 /* ===== Contact page additions: paste at the bottom of rafting.css ===== */
 .header-image {
-  width: 100% height: 300px object-fit:cover;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
   display: block;
 }
 
