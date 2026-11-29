@@ -94,3 +94,295 @@ button[type="submit"]:hover,
 button[type="submit"]:focus {
   background-color: #08405f;
 }
+
+/* rafting.css - shared styles for the whole site */
+:root {
+  --river: #0b5d7a;
+  --deep: #0a2f3f;
+  --foam: #eef6f8;
+  --sun: #f2a33a;
+  --text: #1c2b33;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: #fff;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- Header & Nav ---------- */
+header {
+  background: var(--deep);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a:focus,
+nav a.active {
+  border-bottom-color: var(--sun);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: var(--deep);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: var(--sun);
+}
+
+main {
+  padding: 0;
+}
+
+h2 {
+  color: var(--river);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background: var(--sun);
+  color: var(--deep);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn:hover,
+.btn:focus {
+  background: #ffb858;
+}
+
+/* ---------- Home: Hero ---------- */
+.hero {
+  position: relative;
+}
+
+.hero img {
+  width: 100%;
+  height: 60vh;
+  min-height: 320px;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  transform: translateY(-50%);
+  max-width: 90%;
+  color: #fff;
+  background: rgba(10, 47, 63, 0.7);
+  padding: 1.25rem 1.5rem;
+  border-radius: 6px;
+}
+
+.hero-text h2 {
+  color: #fff;
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.hero-text p {
+  margin: 0;
+}
+
+/* ---------- Home: Grid ---------- */
+.intro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.intro-grid .card {
+  background: var(--foam);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.intro-grid .card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.intro-grid .card div {
+  padding: 1rem;
+}
+
+.intro-grid .card h3 {
+  margin-top: 0;
+  color: var(--river);
+}
+
+/* ---------- Call to action ---------- */
+.cta {
+  background: var(--river);
+  color: #fff;
+  text-align: center;
+  padding: 2.5rem 1rem;
+}
+
+.cta h2 {
+  color: #fff;
+  margin-top: 0;
+}
+
+/* ---------- Newsletter ---------- */
+.newsletter {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.newsletter form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.newsletter label {
+  font-weight: 600;
+}
+
+.newsletter input[type="text"],
+.newsletter input[type="email"] {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #9ab;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+/* ---------- Trips page ---------- */
+.page-intro {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem 0;
+}
+
+.trip-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.trip {
+  border: 1px solid #cfe0e6;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.trip img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.trip div {
+  padding: 1rem;
+}
+
+.trip h3 {
+  margin-top: 0;
+  color: var(--river);
+}
+
+.table-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding-bottom: 0.5rem;
+  color: var(--river);
+}
+
+th,
+td {
+  border: 1px solid #cfe0e6;
+  padding: 0.6rem;
+  text-align: left;
+}
+
+thead th {
+  background: var(--river);
+  color: #fff;
+}
+
+tbody tr:nth-child(even) {
+  background: var(--foam);
+}
+
+@media (min-width: 700px) {
+  .hero-text {
+    max-width: 480px;
+  }
+
+  .hero-text h2 {
+    font-size: 2.6rem;
+  }
+}
