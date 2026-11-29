@@ -2,126 +2,62 @@
 <html lang="en">
 
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact Us | Whitewater Rafting Adventures</title>
-  <meta name="description" content="Contact Whitewater Rafting Adventures for trip reservations, questions, and suggestions.">
+  <title>Wild Water Rafting | Contact Us</title>
   <meta name="author" content="Achieng Mariam">
-  <link rel="stylesheet" href="styles/rafting.css">
+  <meta name="description" content="Contact Wild Water Rafting to ask questions, share comments, or plan your white water rafting trip.">
+  <link rel="stylesheet" href="rafting.css">
 </head>
 
 <body>
-
-  <!-- KEEP the same header and navigation copied from about.html -->
   <header>
-    <h1>White Water Rafting Co.</h1>
-    <img src="images/happy-client.jpg" alt="People enjoying white water rafting" class="header-image">
-
+    <img class="logo" src="images/logo.png" alt="Wild Water Rafting logo" width="60" height="60">
+    <h1>Wild Water Rafting</h1>
     <nav>
-      <a href="../index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="trips.html">Trips</a>
-      <a href="contact.html" class="active">Contact</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="trips.html">Trips</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
     </nav>
   </header>
-
-  <main>
-    <h1>White Water Rafting Co.</h1>
+</body>
+<main>
+  <section class="contact-form">
     <h2>Contact Us</h2>
+    <p>Have a question or ready to plan your trip? Send us a message.</p>
 
-    <section class="contact-info">
-      <h3>Find Us</h3>
-      <address>
-        123 River Road<br>
-        Rexburg, ID 83440<br>
-        Phone: <a href="tel:+256794573239">+256 794 573 239</a><br>
-        Email: <a href="mailto:achiengmariam880@gmail.com">achiengmariam880@gmail.com</a>
-      </address>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>What is your message about?</legend>
+        <label><input type="radio" name="topic" value="booking" checked> Booking</label>
+        <label><input type="radio" name="topic" value="question"> Question</label>
+        <label><input type="radio" name="topic" value="comment"> Comment</label>
+      </fieldset>
 
-      <iframe class="map" src="https://www.google.com/maps?q=123+River+Road,+Rexburg,+ID+83440&output=embed" title="Map showing our location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </section>
+      <label for="message">Your message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
 
-    <section class="team">
-      <h3>Meet Our Guides</h3>
-      <div class="team-grid">
-        <figure>
-          <img src="images/guide1.jpg" alt="Portrait of Sam Rivers" width="200" height="200" loading="lazy">
-          <figcaption>Sam Rivers<br>Head River Guide</figcaption>
-        </figure>
-        <figure>
-          <img src="images/guide2.jpg" alt="Portrait of Ana Brooks" width="200" height="200" loading="lazy">
-          <figcaption>Ana Brooks<br>Safety Coordinator</figcaption>
-        </figure>
-        <figure>
-          <img src="images/guide3.jpg" alt="Portrait of Leo Stone" width="200" height="200" loading="lazy">
-          <figcaption>Leo Stone<br>Reservations Manager</figcaption>
-        </figure>
-      </div>
-    </section>
+      <label>
+        <input type="checkbox" name="updates" value="yes">
+        Send me trip updates and offers
+      </label>
 
-    <section class="contact-form">
-      <h3>Send Us a Message</h3>
-      <form action="#" method="post">
-        <div class="field">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" required>
-        </div>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+</main>
 
-        <div class="field">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required>
-        </div>
-
-        <fieldset>
-          <legend>Purpose of Your Message</legend>
-          <div>
-            <input type="radio" id="general" name="purpose" value="general" checked>
-            <label for="general">General Inquiry</label>
-          </div>
-          <div>
-            <input type="radio" id="reservation" name="purpose" value="reservation">
-            <label for="reservation">Reservation Question</label>
-          </div>
-          <div>
-            <input type="radio" id="suggestion" name="purpose" value="suggestion">
-            <label for="suggestion">Website Suggestion</label>
-          </div>
-        </fieldset>
-
-        <div class="field">
-          <label for="message">Your message</label>
-          <textarea id="message" name="message" rows="6" required></textarea>
-        </div>
-
-        <div class="checkbox-field">
-          <input type="checkbox" id="newsletter" name="newsletter" value="yes">
-          <label for="newsletter">Please subscribe me to the monthly newsletter</label>
-        </div>
-
-        <button type="submit">Send My Message</button>
-      </form>
-    </section>
-  </main>
-
-  <!-- KEEP the same footer copied from about.html -->
-  <footer>
-    <nav class="social-media">
-      <a href="https://facebook.com">
-        <img src="images/facebook.png" alt="Facebook">
-      </a>
-      <a href="https://www.instagram.com">
-        <img src="images/instagram.png" alt="instagram">
-      </a>
-    </nav>
-    <nav>
-      <a href="../index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="trips.html">Trips</a>
-      <a href="contact.html" class="active">Contact Us</a>
-    </nav>
-    <p>&copy; 2026 Whitewater Rafting Adventures</p>
-  </footer>
-
+<footer>
+  <nav class="social-media">
+    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+  </nav>
+  <p>&copy; 2026 Wild Water Rafting | <a href="contact.html">Contact Us</a></p>
+</footer>
 </body>
 
 </html>
