@@ -1,4 +1,4 @@
-/* ===== Contact page additions: paste at the bottom of rafting.css ===== */
+/* Shared WWR site styles. */
 .header-image {
   width: 100%;
   height: 300px;
@@ -95,7 +95,7 @@ button[type="submit"]:focus {
   background-color: #08405f;
 }
 
-/* rafting.css - shared styles for the whole site */
+/* Shared styles for the whole site */
 :root {
   --river: #0b5d7a;
   --deep: #0a2f3f;
