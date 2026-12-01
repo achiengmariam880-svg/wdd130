@@ -133,9 +133,10 @@ header {
   gap: 0.5rem;
 }
 
-header h1 {
+.site-name {
   margin: 0;
   font-size: 1.4rem;
+  font-weight: 700;
 }
 
 nav ul {
