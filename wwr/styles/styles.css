@@ -202,12 +202,12 @@ main img {
 }
 
 aside {
-  width: 20rem;
-  margin: 1rem auto;
-  border: 1px solid var(--river);
-  padding: 0rem;
-  background-color: var(--foam);
-  color: var(--text);
+  width: 250px;
+  margin: 20px auto;
+  border: 2px solid darkblue;
+  padding: 10px;
+  background-color: lightblue;
+  color: darkblue;
 }
 
 aside img {
