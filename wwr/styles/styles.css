@@ -201,6 +201,11 @@ main img {
   height: auto;
 }
 
+.profile-image {
+  width: 200px;
+  margin: 1rem auto;
+}
+
 aside {
   width: 250px;
   margin: 20px auto;
