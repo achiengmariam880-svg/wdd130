@@ -32,18 +32,21 @@
       <p>Have a question or ready to plan your trip? Send us a message.</p>
 
       <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
         <fieldset>
           <legend>What is your message about?</legend>
-          <label><input type="radio" name="topic" value="booking" checked> Booking</label>
-          <label><input type="radio" name="topic" value="question"> Question</label>
-          <label><input type="radio" name="topic" value="comment"> Comment</label>
+          <label for="topic-booking"><input type="radio" id="topic-booking" name="topic" value="booking" checked> Booking</label>
+          <label for="topic-question"><input type="radio" id="topic-question" name="topic" value="question"> Question</label>
+          <label for="topic-comment"><input type="radio" id="topic-comment" name="topic" value="comment"> Comment</label>
         </fieldset>
 
         <label for="message">Your message</label>
         <textarea id="message" name="message" rows="6" required></textarea>
 
-        <label>
-          <input type="checkbox" name="updates" value="yes">
+        <label for="updates">
+          <input type="checkbox" id="updates" name="updates" value="yes">
           Send me trip updates and offers
         </label>
 
