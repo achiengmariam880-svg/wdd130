@@ -303,7 +303,7 @@ h2 {
   padding: 1rem;
 }
 
-.intro-grid .card h3 {
+.intro-grid .card h2 {
   margin-top: 0;
   color: var(--river);
 }
