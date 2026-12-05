@@ -48,6 +48,8 @@ address {
 /* Form */
 .contact-form form {
   max-width: 600px;
+  display: grid;
+  gap: 0.75rem;
 }
 
 .field,
@@ -451,11 +453,6 @@ footer .socialmedia {
   max-width: 600px;
   margin: 0 auto;
   padding: 2rem 1rem;
-}
-
-.contact-form form {
-  display: grid;
-  gap: 0.75rem;
 }
 
 .contact-form fieldset {
