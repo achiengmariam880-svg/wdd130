@@ -97,6 +97,30 @@
       <p>Tell us your group size and preferred date and we will help you choose.</p>
       <a class="btn" href="contact.html">Contact Us</a>
     </section>
+
+    <section class="contact-form">
+      <h2>Send a Trip Request</h2>
+      <form action="#" method="post">
+        <label for="trip-name">Full Name:</label>
+        <input type="text" id="trip-name" name="name" required>
+
+        <label for="trip-email">Email:</label>
+        <input type="email" id="trip-email" name="email" required>
+
+        <fieldset>
+          <legend>Which trip interests you?</legend>
+          <label for="trip-family"><input type="radio" id="trip-family" name="trip" value="family"> Family Float</label>
+          <label for="trip-canyon"><input type="radio" id="trip-canyon" name="trip" value="canyon"> Canyon Run</label>
+          <label for="trip-extreme"><input type="radio" id="trip-extreme" name="trip" value="extreme"> Extreme Full Day</label>
+        </fieldset>
+
+        <label for="trip-message">Questions or special requests:</label>
+        <textarea id="trip-message" name="message" rows="6"></textarea>
+
+        <label for="trip-updates"><input type="checkbox" id="trip-updates" name="updates" value="yes"> Send me trip updates and offers</label>
+        <button type="submit" class="btn">Send Trip Request</button>
+      </form>
+    </section>
   </main>
 
   <aside>
