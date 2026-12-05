@@ -267,7 +267,7 @@ h2 {
   border-radius: 6px;
 }
 
-.hero-text h2 {
+.hero-text h1 {
   color: #fff;
   margin: 0 0 0.5rem;
   font-size: 2rem;
@@ -425,7 +425,7 @@ tbody tr:nth-child(even) {
     max-width: 480px;
   }
 
-  .hero-text h2 {
+  .hero-text h1 {
     font-size: 2.6rem;
   }
 }
