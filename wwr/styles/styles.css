@@ -6,7 +6,7 @@
   display: block;
 }
 
-.social-media img {
+.socialmedia img {
   width: 32px;
   height: auto;
 }
@@ -437,7 +437,7 @@ tbody tr:nth-child(even) {
 }
 
 /* Social media nav in footer */
-footer .social-media {
+footer .socialmedia {
   display: flex;
   justify-content: center;
   gap: 1rem;
